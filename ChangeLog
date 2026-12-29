@@ -1,3 +1,15 @@
+20261229
+ * Added a note to README that this is unmaintained.
+ * Fixed argument parsing EOF bug on platforms where `char` is unsigned
+     (github user carlosqwqqwq).
+
+20260922
+ * Fixed osc_message_handler() incompatible pointer type error.
+
+20210101
+ * Fixed bug in ALSA/JACK MIDI merge.
+ * Fixed multiply-defined variable errors for gcc 10.
+
 20121110
  * Added support for a default window icon, and included an icon file
      (32x32 only for now, not installing).

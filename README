@@ -1,11 +1,17 @@
 ghostess - A GUI host for DSSI plugins
 ======================================
-Copyright (C) 2012 by Sean Bolton and others.
+Copyright (C) 2026 by Thea Bolton and others.
 
-This is sloppy, hurried HACKWARE -- please do not consider
-this exemplary of the authors' skills or preferences, nor
-of good DSSI or general programming practices. (In particular,
-I don't want anyone attributing my mess to Chris or Steve ;-)
+This project is UNMAINTAINED. I recommend you find another DSSI
+host.
+
+ghostess is old, still uses the end-of-lifed GTK+ 2.0, was never
+more than a quick hack at a DSSI host with a GUI frontend, and
+hasn't been seriously updated since 2012. It is sloppy, hurried
+code -- please do not consider it exemplary of the authors' skills
+or preferences, nor of good DSSI or general programming practices.
+(In particular, I don't want anyone attributing my mess to Chris
+or Steve ;-)
 
 ghostess is licensed under the GNU General Public License,
 version 2 or later, and comes with ABSOLUTELY NO WARRANTY,
@@ -183,4 +189,3 @@ exec /tmp/dssi/bin/ghostess \
  -port 31 0.5 \
  -port 32 440 \
  'xsynth-dssi.so':'Xsynth' \
-

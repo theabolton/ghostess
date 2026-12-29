@@ -1,6 +1,6 @@
 ghostess - A GUI host for DSSI plugins
 ======================================
-Copyright (C) 2009 by Sean Bolton and others.
+Copyright (C) 2009 by Thea Bolton and others.
 
 This is sloppy, hurried HACKWARE -- please do not consider
 this exemplary of the authors' skills or preferences, nor
@@ -36,6 +36,8 @@ Contributions have come from:
 - ALSA client type and JACK MIDI API fixes from Dmitry Baikov
 
 - JACK session support by Torben Hohn
+
+- argument parsing bugfix by github user carlosqwqqwq
 
 GPL-licensed code was borrowed from:
 

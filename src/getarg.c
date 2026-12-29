@@ -1,6 +1,6 @@
 /* ghostess configuration input/output routines
  *
- * Copyright (C) 2005, 2009 Sean Bolton and others.
+ * Copyright (C) 2005, 2009, 2026 Thea Bolton and others.
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public License as
@@ -18,8 +18,7 @@
  * Boston, MA 02110-1301 USA.
  */
 
-#define _BSD_SOURCE    1
-#define _SVID_SOURCE   1
+#define _DEFAULT_SOURCE 1
 #define _ISOC99_SOURCE 1
 
 #ifdef HAVE_CONFIG_H
@@ -326,4 +325,3 @@ getarg(void)
 
     return NULL;
 }
-
