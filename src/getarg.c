@@ -163,7 +163,7 @@ getarg_init_with_file(char *filename)
 static int
 getarg_read_file_arg(getarg_state *state)
 {
-    char c;
+    int c;
     int len, done, parse_state;
 
     if (fseek(state->state.file.fh, state->state.file.next, SEEK_SET) < 0) {
